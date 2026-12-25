@@ -10,6 +10,12 @@
 
 **潛台詞**是角色真正想說，卻沒有直接說出來的意思。話和行為不一致時，讀者會自己補上感情。
 
+海明威的**冰山理論**談的是類似的事：故事只寫出表面，更深的意思不明說，讓它自己透出來 [[1]](https://en.wikipedia.org/wiki/Iceberg_theory)。
+
+![水面上只露出一小部分的冰山，水面下的體積大得多](images/iceberg.jpg)
+
+*圖：冰山。水面上是說出口的話，水面下是沒說的感情。這是用兩張冰山照片合成的示意圖。作者 Uwe Kils（冰山）與 Wiska Bodo（天空），[CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)，[原始頁面](https://commons.wikimedia.org/wiki/File:Iceberg.jpg)，已縮小。*
+
 直接說明：
 
 > 知夏很在意方郁，看到她累了覺得心疼。
@@ -79,3 +85,7 @@
 | 甜到停不下來 | 加入時間限制、工作或另一個人的需求 |
 
 下一步：[寫第一章](07-opening.md)。
+
+## 參考資料
+
+1. 維基百科，[Iceberg theory](https://en.wikipedia.org/wiki/Iceberg_theory)。

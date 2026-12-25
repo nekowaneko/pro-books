@@ -106,7 +106,7 @@
   "description": "給第一次寫小說或第一次接觸百合的人：從一句話企劃做到完成開頭、修稿並發表。",
   "status": "初版",
   "cover": "overlap",
-  "spreads": false,
+  "spreads": true,
   "problems": [
    {
     "q": "不確定百合是什麼、讀者期待什麼",
@@ -186,7 +186,7 @@
     "file": "06-scenes.md",
     "name": "寫出有心動感的場景",
     "summary": "讓動作、停頓和沒說完的話透露感情，不急著替讀者下結論。",
-    "size": 1280
+    "size": 1714
    },
    {
     "id": "07",
