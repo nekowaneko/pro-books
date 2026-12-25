@@ -11,7 +11,7 @@
 
 ## 給 agent
 
-從 [llms.txt](llms.txt ':ignore') 開始：它列出每一章的摘要與 Markdown 路徑。網頁和 agent 讀的是同一份檔案。
+從 [llms.txt](llms.txt) 開始：它列出每一章的摘要與 Markdown 路徑。網頁和 agent 讀的是同一份檔案。
 
 ## 維護
 
