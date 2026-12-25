@@ -7,6 +7,7 @@
 <!-- toc:start -->
 - [如何從 0 粉絲社群帳號導流](books/social-traffic/README.md)（初版）：給第一次經營社群的人：從一個粉絲都沒有開始，把陌生人帶到你的網站、表單或商品頁。
 - [如何寫出吸引人的輕小說百合作品](books/yuri-light-novel/README.md)（初版）：給第一次寫小說或第一次接觸百合的人：從一句話企劃做到完成開頭、修稿並發表。
+- [如何將人力資源管理的概念應用到 AI 資源管理](books/ai-resource-management/README.md)（初版）：給第一次管理多個 AI 工具的人：借用人資的方法，決定工作交給誰、給多少權限、怎麼考核，以及何時停用。
 <!-- toc:end -->
 
 ## 給 agent

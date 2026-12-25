@@ -31,3 +31,19 @@
 - [第 7 章　寫第一章與安排連載](books/yuri-light-novel/07-opening.md)：第一章要讓讀者認識一個人、遇見另一個人，並想知道接下來怎麼辦。
 - [第 8 章　分三輪修稿](books/yuri-light-novel/08-revision.md)：先修故事，再修場景，最後修句子；順序相反會白費工夫。
 - [第 9 章　發表、投稿與速查](books/yuri-light-novel/09-publish-and-cheatsheet.md)：選一個地方發表，核對官方規定；30 天行動表、元素表和名詞也在這裡查。
+
+## 如何將人力資源管理的概念應用到 AI 資源管理
+
+給第一次管理多個 AI 工具的人：借用人資的方法，決定工作交給誰、給多少權限、怎麼考核，以及何時停用。
+
+- [書籍首頁](books/ai-resource-management/README.md)：狀態 初版
+- [第 1 章　借方法，不借身分](books/ai-resource-management/01-mindset.md)：用管人的方法管理 AI 的工作，但不把 AI 當員工，責任一直留在人身上。
+- [第 2 章　盤點工作與手上的 AI](books/ai-resource-management/02-inventory.md)：先看需要完成哪些工作，再看手上有哪些 AI，最後才決定要不要多買。
+- [第 3 章　寫一份 AI 任務說明書](books/ai-resource-management/03-job-analysis.md)：把工作拆成步驟，逐步決定由人或 AI 做，再寫清楚交付標準和停止條件。
+- [第 4 章　用實際工作挑選 AI](books/ai-resource-management/04-selection.md)：不看排行榜和自我介紹，拿你的真實工作出題，用同一套標準比較。
+- [第 5 章　替 AI 準備到職資料](books/ai-resource-management/05-onboarding.md)：給它剛好夠用的背景、規則和範例，並用試用期確認，而不是一次塞進所有文件。
+- [第 6 章　設定權限與人工核准](books/ai-resource-management/06-authority.md)：只給完成工作所需的權限，並讓人守在無法挽回的動作前面。
+- [第 7 章　定期考核 AI 的表現](books/ai-resource-management/07-performance.md)：用固定抽查和少數指標看趨勢，並把嚴重錯誤和小瑕疵分開算。
+- [第 8 章　管理成本與額度](books/ai-resource-management/08-cost.md)：算每一件「能用的成果」花多少，不只看訂閱費，再把有限的額度留給重要的工作。
+- [第 9 章　改善、更換與停用](books/ai-resource-management/09-improve-retire.md)：表現不好時，先找原因再修；修不好就換，不需要了就乾淨地關掉。
+- [第 10 章　30 天行動表與速查](books/ai-resource-management/10-plan-and-cheatsheet.md)：用 30 天把一件工作交給 AI 並管好它；名詞、會議流程和判斷表也在這裡查。
