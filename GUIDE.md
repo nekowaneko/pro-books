@@ -78,7 +78,7 @@ python -m http.server 8790 --bind 127.0.0.1
 ## 網頁樣式
 
 - `site/design.css`：顏色、字級與元件，來自「暖石板琥珀」設計系統，不要直接改。
-- `site/app.css`：書架、書背、封面與跨頁的版面，只使用上面的顏色與字級。
+- `site/app.css`：書架、書背、封面與跨頁的版面，顏色與字級取自上面的檔案。例外是書的內容：內文 17px、表格 15px、圖說 13px，要調整就改檔案開頭的 `--read-` 變數，改完在手機寬度檢查表格有沒有超出畫面。
 - `site/app.js`：讀取 `library.json` 和 Markdown，在瀏覽器排版。
 
 ## 轉成 skill

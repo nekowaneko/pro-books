@@ -1,4 +1,6 @@
-/* 以下只有版面配置，顏色、字級、圓角一律取自設計系統 */
+/* 以下只有版面配置，顏色、字級、圓角取自設計系統；唯一例外是下面的閱讀字級 */
+/* 閱讀字級：設計系統的 15px 適合介面，長時間讀中文偏小，所以書的內容（.prose）另外放大 */
+:root { --read-body: 400 17px/28px var(--font-sans); --read-title: 500 22px/30px var(--font-sans); --read-sub: 500 18px/28px var(--font-sans); --read-table: 15px; --read-table-line: 24px; --read-note: 13px; --read-note-line: 20px; }
 *, *::before, *::after { box-sizing: border-box; }
 html { scroll-padding-top: 88px; }
 body { overflow-x: clip; }
@@ -55,13 +57,18 @@ button.front, .spine { cursor: pointer; }
 .sl-list-item[aria-current="page"] { background: var(--amber-soft); color: var(--amber-text); font-weight: 500; }
 .toggle { display: none; }
 .prose { display: grid; gap: var(--space-4); min-width: 0; overflow-wrap: anywhere; }
+.prose, .prose .sl-text-body { font: var(--read-body); }
+.prose .sl-text-title { font: var(--read-title); }
+.prose h3:not(.sl-text-title) { font: var(--read-sub); }
+.prose .mini, .prose .mini table, .prose .sl-check { font-size: var(--read-table); line-height: var(--read-table-line); }
+.prose .sl-text-caption, .prose .sl-card-label { font-size: var(--read-note); line-height: var(--read-note-line); }
 .prose h2 { margin-top: var(--space-6); }
 .prose h3 { margin-top: var(--space-2); font-weight: 500; }
 .prose ul, .prose ol { padding-left: var(--space-6); display: grid; gap: var(--space-2); }
 .prose li > * + * { margin-top: var(--space-2); }
 .prose ul.checks { list-style: none; padding: var(--space-4); }
 .prose .checks .sl-check { align-items: start; }
-.prose .checks input { margin-top: 2px; flex: none; }
+.prose .checks input { margin-top: 5px; flex: none; }
 .prose strong { font-weight: 500; }
 .prose blockquote { margin: 0; padding: var(--space-3) var(--space-4); background: var(--surface-card); border-radius: var(--radius-md); }
 .prose blockquote > p + p { margin-top: var(--space-2); }
